@@ -2,27 +2,27 @@
 class Nevuno < Formula
   desc "CLI e servidor MCP do Nevuno, plataforma brasileira para colocar apps no ar"
   homepage "https://nevuno.io"
-  version "0.5.1"
+  version "0.5.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.1/nevuno-darwin-arm64"
-      sha256 "908de6c385d421fef18e6f9cbf2c231118edb9b8b3829ae7c519aea61a02ae52"
+      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.2/nevuno-darwin-arm64"
+      sha256 "92cb63227f9d87bc18eaa5260637e299ff07aa04740f8f787a8348baed64cb42"
     end
     on_intel do
-      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.1/nevuno-darwin-amd64"
-      sha256 "232d69d3480196745859311845aba0818d76cf23b669e79b026d39ac99980fbf"
+      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.2/nevuno-darwin-amd64"
+      sha256 "fb3aebac39f87f0389925eade61b2bd06b902581d1d6c84b686b7fe62077bd55"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.1/nevuno-linux-arm64"
-      sha256 "132f3ef13e72e274bb11eeb667e67b346a6ea4fdfc1716b9c17cc10967f617dc"
+      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.2/nevuno-linux-arm64"
+      sha256 "43a937ff9e9c0be2a074dc46530d0f9a1a132d595113ad7dea6d8fcdf5e812ac"
     end
     on_intel do
-      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.1/nevuno-linux-amd64"
-      sha256 "fff042c82f4c24e7b6f5414c785a41b62a36ba8db02eac890103b48125376815"
+      url "https://github.com/Nevuno/nevuno-cli/releases/download/cli-v0.5.2/nevuno-linux-amd64"
+      sha256 "a087b57ae37a0f7373a528f406a2452cb0d1ceafa561680bd2b03329a9917184"
     end
   end
 
